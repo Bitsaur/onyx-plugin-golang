@@ -1,0 +1,3 @@
+[submodule "libs/tree-sitter-go"]
+	path = libs/tree-sitter-go
+	url = git@github.com:tree-sitter/tree-sitter-go.git

@@ -1,0 +1,25 @@
+{
+  "id": "Golang",
+  "name": "Go",
+  "publisher": "Bitsaur",
+  "description": "Syntax highlighting for Go language",
+  "author": "Bitsaur",
+  "version": "1.0.0",
+  "type": "python",
+  "definitions": {
+    "languages": [
+      {
+        "id": "go",
+        "name": "Go",
+        "extensions": [ "go" ],
+        "rules": {
+          "type": "tree-sitter",
+          "color": "queries/color.scm",
+          "pinLine": "queries/pin_line.scm",
+          "indent": "queries/indent.scm",
+          "fold": "queries/fold.scm"
+        }
+      }
+    ]
+  }
+}
